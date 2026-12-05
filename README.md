@@ -1,51 +1,60 @@
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Matheus%20de%20Abreu&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer&descAlignY=58&descSize=18" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0D0221,50:7B2FF7,100:FF2A6D&height=230&section=header&text=MATHEUS%20DE%20ABREU&fontSize=55&fontColor=05D9E8&stroke=FF2A6D&strokeWidth=2&animation=twinkling&fontAlignY=40&desc=//%20FULL%20STACK%20NETRUNNER&descAlignY=62&descSize=18" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=520&lines=React+%7C+Node.js+%7C+AWS;Building+things+for+the+web;Guitar+player+%F0%9F%8E%B8+%26+gamer+%F0%9F%8E%AE" />
+  <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=22&pause=800&color=FF2A6D&center=true&vCenter=true&width=600&lines=%3E+INITIALIZING+NEURAL+LINK...;%3E+USER%3A+MATHEUS_DE_ABREU;%3E+CLASS%3A+FULL_STACK_DEVELOPER;%3E+STATUS%3A+ONLINE+%E2%96%88" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/SEU_LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:SEU_EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=SEU_USUARIO&style=for-the-badge&color=36BCF7&label=PROFILE+VIEWS" />
+  <a href="https://www.linkedin.com/in/SEU_LINKEDIN/"><img src="https://img.shields.io/badge/LINKEDIN-0D0221?style=for-the-badge&logo=linkedin&logoColor=05D9E8" /></a>
+  <a href="mailto:SEU_EMAIL"><img src="https://img.shields.io/badge/EMAIL-0D0221?style=for-the-badge&logo=gmail&logoColor=FF2A6D" /></a>
+  <img src="https://komarev.com/ghpvc/?username=SEU_USUARIO&style=for-the-badge&color=7B2FF7&label=NETRUNNERS+CONNECTED" />
 </p>
 
-## 👨‍💻 About me
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:FF2A6D,50:7B2FF7,100:05D9E8&height=3" />
 
-- 🎓 Bachelor's degree in Science and Technology
-- 💻 Fell in love with programming at 18 and never stopped
-- 🔭 Currently working on **...**
-- 🌱 Learning **...**
+## `> whoami`
 
-> *"The harder the challenge, the faster I'll solve it next time."* — me
+```text
+[SYS]  boot --user matheus_de_abreu
+[ OK ] education ........ B.Sc. Science & Technology
+[ OK ] first_contact .... fell in love with code at 18
+[ OK ] current_mission .. ...
+[ OK ] learning ......... ...
+[WARN] motto ............ "The harder the challenge, the faster I'll solve it next time."
+```
 
-## 🛠️ Tech Stack
+## `> loadout --stack`
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,redux,nodejs,js,html,css,mongodb,firebase,mysql,aws,git" />
+  <img src="https://skillicons.dev/icons?i=react,redux,nodejs,js,html,css,mongodb,firebase,mysql,aws,git&theme=dark" />
 </p>
 
-## 📊 GitHub Stats
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:05D9E8,50:7B2FF7,100:FF2A6D&height=3" />
+
+## `> scan --github`
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&include_all_commits=true&bg_color=0D0221&title_color=FF2A6D&icon_color=05D9E8&text_color=F9F002&border_color=FF2A6D" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&langs_count=6&bg_color=0D0221&title_color=FF2A6D&text_color=05D9E8&border_color=FF2A6D" />
 </p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=SEU_USUARIO&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=SEU_USUARIO&background=0D0221&border=FF2A6D&stroke=FF2A6D&ring=FF2A6D&fire=05D9E8&currStreakNum=F9F002&sideNums=05D9E8&currStreakLabel=FF2A6D&sideLabels=FF2A6D&dates=7B2FF7" />
+</p>
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=SEU_USUARIO&bg_color=0D0221&color=05D9E8&line=FF2A6D&point=F9F002&area=true&area_color=FF2A6D&hide_border=true" />
 </p>
 
-## 🐍 Contributions
+## `> trace --contributions`
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SEU_USUARIO/SEU_USUARIO/output/github-snake-dark.svg" />
   <img alt="snake" src="https://raw.githubusercontent.com/SEU_USUARIO/SEU_USUARIO/output/github-snake.svg" />
 </picture>
 
-## 🎧 Off the keyboard
+## `> side_quests`
 
-🎮 Gaming · 🎸 Electric guitar · 🎧 Music all day
+🎮 Gaming &nbsp;·&nbsp; 🎸 Electric guitar &nbsp;·&nbsp; 🎧 Synthwave on loop
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&section=footer&height=120" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF2A6D,50:7B2FF7,100:0D0221&section=footer&height=130&text=//%20END%20OF%20TRANSMISSION&fontSize=18&fontColor=05D9E8&fontAlignY=70" />
