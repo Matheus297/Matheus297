@@ -40,10 +40,10 @@
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&langs_count=6&exclude_repo=REPO_ANTIGO1,REPO_ANTIGO2&bg_color=0D0221&title_color=FF2A6D&text_color=05D9E8&border_color=FF2A6D" />
 </p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=SEU_USUARIO&starting_year=2026&background=0D0221&border=FF2A6D&stroke=FF2A6D&ring=FF2A6D&fire=05D9E8&currStreakNum=F9F002&sideNums=05D9E8&currStreakLabel=FF2A6D&sideLabels=FF2A6D&dates=7B2FF7" />
+  <img src="https://streak-stats.demolab.com?user=Matheus297&starting_year=2026&background=0D0221&border=FF2A6D&stroke=FF2A6D&ring=FF2A6D&fire=05D9E8&currStreakNum=F9F002&sideNums=05D9E8&currStreakLabel=FF2A6D&sideLabels=FF2A6D&dates=7B2FF7" />
 </p>
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=SEU_USUARIO&from=2026-11-01&bg_color=0D0221&color=05D9E8&line=FF2A6D&point=F9F002&area=true&area_color=FF2A6D&hide_border=true" />
+  <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Matheus297&from=2026-11-01&bg_color=0D0221&color=05D9E8&line=FF2A6D&point=F9F002&area=true&area_color=FF2A6D&hide_border=true" />
 </p>
 
 ## `> trace --contributions`
